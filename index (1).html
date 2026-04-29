@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choisir son terrain à bâtir en Alsace et Franche-Comté | Maisons Stéphane Berger</title>
+<meta name="description" content="Terrain diffus ou lotissement, PLU, viabilisation, orientation : tous nos conseils pour choisir le bon terrain à bâtir en Alsace et Franche-Comté.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sand: #F5F0E8;
+    --sand-dark: #E8E0D0;
+    --terre: #8B6914;
+    --terre-light: #C4922A;
+    --bois: #3D2B1F;
+    --bois-light: #6B4C38;
+    --vert: #3A5C3A;
+    --vert-light: #E8F0E8;
+    --gris: #8A8580;
+    --gris-light: #F0EDE8;
+    --blanc: #FDFAF5;
+    --text: #2A2018;
+    --text-muted: #6B6055;
+    --border: rgba(61,43,31,0.12);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--blanc);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--blanc);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+  }
+
+  .nav-logo {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--bois);
+    letter-spacing: 0.02em;
+  }
+
+  .nav-logo span {
+    color: var(--terre);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--terre); }
+
+  .nav-cta {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 7px 16px;
+    background: var(--terre);
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .nav-cta:hover { background: var(--bois); }
+
+  /* HERO */
+  .hero {
+    background: var(--sand);
+    border-bottom: 1px solid var(--sand-dark);
+    padding: 3.5rem 2rem 3rem;
+    max-width: 100%;
+  }
+
+  .hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+    color: var(--gris);
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .breadcrumb a {
+    color: var(--gris);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .breadcrumb a:hover { color: var(--terre); }
+
+  .breadcrumb-sep { color: var(--sand-dark); font-size: 14px; }
+
+  .breadcrumb-current { color: var(--text-muted); }
+
+  .hero h1 {
+    font-family: 'Lora', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 500;
+    line-height: 1.25;
+    color: var(--bois);
+    margin-bottom: 1.25rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-intro {
+    font-size: 17px;
+    color: var(--text-muted);
+    line-height: 1.75;
+    max-width: 640px;
+    margin-bottom: 1.75rem;
+  }
+
+  .hero-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tag {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 3px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+
+  .tag-terrain { background: #EAF0E8; color: var(--vert); border: 1px solid #C8DAC4; }
+  .tag-budget { background: #FDF3E3; color: var(--terre); border: 1px solid #E8D4A8; }
+  .tag-alsace { background: #EAE8F5; color: #4A3A8A; border: 1px solid #C8C0E0; }
+
+  /* LAYOUT */
+  .page-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  /* SIDEBAR */
+  .sidebar {
+    position: sticky;
+    top: 80px;
+  }
+
+  .sommaire {
+    background: var(--gris-light);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .sommaire-title {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gris);
+    margin-bottom: 1rem;
+  }
+
+  .sommaire ol {
+    list-style: none;
+    counter-reset: toc;
+  }
+
+  .sommaire ol li {
+    counter-increment: toc;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+
+  .sommaire ol li:last-child { border-bottom: none; }
+
+  .sommaire ol li::before {
+    content: counter(toc, decimal-leading-zero);
+    font-size: 10px;
+    color: var(--terre-light);
+    font-weight: 500;
+    min-width: 18px;
+  }
+
+  .sommaire ol li a {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-decoration: none;
+    line-height: 1.4;
+    transition: color 0.2s;
+  }
+
+  .sommaire ol li a:hover { color: var(--terre); }
+
+  .sidebar-cta {
+    background: var(--bois);
+    border-radius: 6px;
+    padding: 1.5rem;
+    color: white;
+  }
+
+  .sidebar-cta-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 0.75rem;
+  }
+
+  .sidebar-cta p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 1rem;
+  }
+
+  .sidebar-cta a {
+    display: block;
+    text-align: center;
+    padding: 9px;
+    background: var(--terre);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background 0.2s;
+    margin-bottom: 8px;
+  }
+
+  .sidebar-cta a:hover { background: var(--terre-light); }
+
+  .sidebar-cta a.secondary {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: rgba(255,255,255,0.75);
+  }
+
+  .sidebar-cta a.secondary:hover {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.4);
+  }
+
+  /* MAIN CONTENT */
+  .main-content {}
+
+  /* SECTION */
+  .content-section {
+    margin-bottom: 3.5rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .content-section:last-of-type { border-bottom: none; }
+
+  .section-number {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--terre-light);
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-number::after {
+    content: '';
+    display: block;
+    height: 1px;
+    width: 32px;
+    background: var(--terre-light);
+    opacity: 0.4;
+  }
+
+  h2 {
+    font-family: 'Lora', serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--bois);
+    margin-bottom: 1rem;
+    line-height: 1.35;
+  }
+
+  .body-text {
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  .body-text strong {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  /* ENCART LOCAL */
+  .local-note {
+    margin: 1.25rem 0;
+    padding: 1rem 1.25rem;
+    background: var(--vert-light);
+    border-left: 3px solid var(--vert);
+    border-radius: 0 4px 4px 0;
+  }
+
+  .local-note-label {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--vert);
+    margin-bottom: 4px;
+  }
+
+  .local-note p {
+    font-size: 13px;
+    color: #2D4A2D;
+    line-height: 1.65;
+  }
+
+  /* SATELLITE LINKS */
+  .satellite-group {
+    margin-top: 1.5rem;
+  }
+
+  .satellite-label {
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gris);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .satellite-label::before {
+    content: '';
+    display: block;
+    width: 12px;
+    height: 1px;
+    background: var(--gris);
+  }
+
+  .satellite-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--blanc);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 6px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .satellite-link:hover {
+    border-color: var(--terre-light);
+    background: #FDF8F0;
+  }
+
+  .satellite-link-text {
+    font-size: 13px;
+    color: var(--text);
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  .satellite-link-arrow {
+    font-size: 14px;
+    color: var(--terre-light);
+    flex-shrink: 0;
+  }
+
+  .satellite-link-badge {
+    font-size: 10px;
+    padding: 2px 7px;
+    background: var(--sand);
+    border: 1px solid var(--sand-dark);
+    border-radius: 3px;
+    color: var(--gris);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* SECTION LOCALE */
+  .local-section {
+    margin-bottom: 3.5rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .local-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .local-zone {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .local-zone-header {
+    padding: 10px 14px;
+    background: var(--sand);
+    border-bottom: 1px solid var(--sand-dark);
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--terre);
+  }
+
+  .local-zone-links {
+    padding: 8px 0;
+  }
+
+  .local-zone-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 14px;
+    text-decoration: none;
+    font-size: 13px;
+    color: var(--text-muted);
+    transition: background 0.15s, color 0.15s;
+    gap: 8px;
+  }
+
+  .local-zone-link:hover {
+    background: #FDF8F0;
+    color: var(--terre);
+  }
+
+  .local-zone-link span:last-child {
+    font-size: 12px;
+    color: var(--terre-light);
+    flex-shrink: 0;
+  }
+
+  .local-note-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--vert);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .local-note-link:hover { color: var(--bois); }
+
+  @media (max-width: 768px) {
+    .local-grid { grid-template-columns: 1fr; }
+  }
+
+  /* FAQ */
+  .faq-section {
+    margin-bottom: 3.5rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .faq-section h2 {
+    margin-bottom: 1.5rem;
+  }
+
+  details {
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+
+  details[open] {
+    border-color: var(--terre-light);
+  }
+
+  summary {
+    padding: 14px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    background: var(--blanc);
+    transition: background 0.2s;
+    user-select: none;
+  }
+
+  summary::-webkit-details-marker { display: none; }
+
+  summary:hover { background: var(--gris-light); }
+
+  details[open] summary { background: #FDF8F0; color: var(--terre); }
+
+  .summary-icon {
+    font-size: 18px;
+    color: var(--terre-light);
+    transition: transform 0.2s;
+    flex-shrink: 0;
+  }
+
+  details[open] .summary-icon { transform: rotate(45deg); }
+
+  .faq-answer {
+    padding: 0 16px 16px;
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.75;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    background: var(--blanc);
+  }
+
+  /* CTA FINAL */
+  .cta-final {
+    background: var(--sand);
+    border: 1px solid var(--sand-dark);
+    border-radius: 8px;
+    padding: 2.5rem;
+    text-align: center;
+  }
+
+  .cta-final-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--terre-light);
+    margin-bottom: 0.75rem;
+  }
+
+  .cta-final h2 {
+    font-family: 'Lora', serif;
+    font-size: 22px;
+    color: var(--bois);
+    margin-bottom: 0.75rem;
+  }
+
+  .cta-final p {
+    font-size: 14px;
+    color: var(--text-muted);
+    max-width: 480px;
+    margin: 0 auto 1.75rem;
+    line-height: 1.7;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    padding: 12px 24px;
+    background: var(--terre);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-primary:hover { background: var(--bois); }
+
+  .btn-secondary {
+    padding: 12px 24px;
+    background: transparent;
+    color: var(--bois);
+    border: 1px solid var(--bois-light);
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-secondary:hover {
+    background: var(--bois);
+    color: white;
+    border-color: var(--bois);
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 12px;
+    color: var(--gris);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .page-layout {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .sidebar {
+      position: static;
+      order: -1;
+    }
+
+    .nav-links { display: none; }
+
+    h2 { font-size: 19px; }
+
+    .cta-final { padding: 1.75rem 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Maisons <span>Stéphane Berger</span></div>
+  <ul class="nav-links">
+    <li><a href="#">Nos maisons</a></li>
+    <li><a href="#">Terrains</a></li>
+    <li><a href="#">Nos garanties</a></li>
+    <li><a href="#" style="color: var(--terre); font-weight: 500;">Guides & conseils</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Démarrer mon projet</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="#">Accueil</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="#">Guides & conseils</a>
+      <span class="breadcrumb-sep">›</span>
+      <span class="breadcrumb-current">Choisir son terrain à bâtir</span>
+    </nav>
+
+    <h1>Comment choisir le bon terrain à bâtir pour construire sa maison ?</h1>
+
+    <p class="hero-intro">Trouver le bon terrain, c'est souvent la première grande décision d'un projet de construction. En Alsace et en Franche-Comté, les options varient fortement d'un secteur à l'autre. Ce guide vous aide à poser les bonnes questions avant d'acheter.</p>
+
+    <div class="hero-tags">
+      <span class="tag tag-terrain">Terrain</span>
+      <span class="tag tag-budget">Budget</span>
+      <span class="tag tag-alsace">Alsace · Franche-Comté</span>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE LAYOUT -->
+<div class="page-layout">
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- SECTION 1 -->
+    <section class="content-section" id="s1">
+      <div class="section-number">Section 01</div>
+      <h2>Terrain diffus ou lotissement : quelle différence ?</h2>
+      <p class="body-text">Un terrain en <strong>lotissement</strong> est viabilisé, borné et soumis à un règlement de lotissement. C'est souvent la solution la plus simple pour construire rapidement, avec moins de surprises techniques. Un <strong>terrain diffus</strong> offre plus de liberté, mais impose plus de vérifications : constructibilité, accès, réseaux, contraintes du PLU.</p>
+      <p class="body-text">Le choix dépend de votre projet, de votre tolérance au risque et de votre budget global. Les deux options ont leurs avantages selon votre situation.</p>
+
+      <div class="local-note">
+        <div class="local-note-label">En Alsace et Franche-Comté</div>
+        <p>Les lotissements sont nombreux autour de Colmar et Mulhouse. En Franche-Comté, les terrains diffus peuvent être plus accessibles budgétairement, notamment dans le Doubs et la Haute-Saône.</p>
+        <a href="#local" class="local-note-link">→ Trouver un terrain dans votre secteur</a>
+      </div>
+
+      <div class="satellite-group">
+        <div class="satellite-label">Article associé</div>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Terrain diffus ou lotissement : que choisir ?</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="content-section" id="s2">
+      <div class="section-number">Section 02</div>
+      <h2>Comment vérifier si un terrain est constructible ?</h2>
+      <p class="body-text">Avant tout achat, il faut impérativement consulter le <strong>PLU (Plan Local d'Urbanisme)</strong> de la commune. C'est lui qui définit si la parcelle est constructible, dans quelle zone elle se trouve et quelles règles s'appliquent : emprise au sol maximale, hauteur, recul par rapport aux limites séparatives.</p>
+      <p class="body-text">Le <strong>certificat d'urbanisme opérationnel</strong> est l'outil le plus fiable pour obtenir une réponse officielle avant d'acheter. Il est gratuit et valable 18 mois.</p>
+
+      <div class="satellite-group">
+        <div class="satellite-label">Articles associés</div>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Comment savoir si un terrain est constructible ?</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">PLU : ce qu'il faut vérifier avant d'acheter</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="content-section" id="s3">
+      <div class="section-number">Section 03</div>
+      <h2>Viabilisation, pente, accès et réseaux</h2>
+      <p class="body-text">Un terrain non viabilisé nécessite des travaux de raccordement aux réseaux publics : eau, électricité, assainissement. Ces coûts peuvent varier de <strong>quelques milliers à plusieurs dizaines de milliers d'euros</strong> selon la distance aux réseaux et la configuration du terrain.</p>
+      <p class="body-text">La pente du terrain est aussi un facteur majeur : elle influence le coût de terrassement, la conception de la maison et parfois la faisabilité du projet.</p>
+
+      <div class="satellite-group">
+        <div class="satellite-label">Articles associés</div>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Viabilisation d'un terrain : définition, étapes et coûts</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Pente, accès, réseaux : les points à vérifier</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="content-section" id="s4">
+      <div class="section-number">Section 04</div>
+      <h2>Orientation du terrain : comment bien implanter sa maison ?</h2>
+      <p class="body-text">L'orientation du terrain détermine en grande partie le <strong>confort thermique</strong> de votre maison. Un terrain exposé sud permet des apports solaires passifs en hiver et une meilleure luminosité naturelle. Elle influence aussi la position de la maison sur la parcelle et la localisation des pièces de vie.</p>
+
+      <div class="local-note">
+        <div class="local-note-label">Point local</div>
+        <p>En Franche-Comté, les vallées peuvent créer des zones d'ombre importantes l'hiver : un point à anticiper dès le choix du terrain.</p>
+        <a href="#local" class="local-note-link">→ Voir les terrains disponibles dans votre secteur</a>
+      </div>
+
+      <div class="satellite-group">
+        <div class="satellite-label">Article associé</div>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Orientation du terrain : comment bien implanter sa maison ?</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="content-section" id="s5">
+      <div class="section-number">Section 05</div>
+      <h2>Budget terrain : les frais à anticiper</h2>
+      <p class="body-text">Le prix d'achat du terrain n'est pas le seul coût à prévoir. Il faut ajouter les <strong>frais de notaire</strong> (environ 7 à 8 %), les éventuels frais de bornage, la taxe d'aménagement, et les coûts de viabilisation si le terrain n'est pas raccordé.</p>
+      <p class="body-text">Au total, le budget terrain représente souvent <strong>20 à 30 % du coût global</strong> d'un projet maison + terrain. L'anticiper dès le départ évite les mauvaises surprises lors du plan de financement.</p>
+
+      <div class="local-note">
+        <div class="local-note-label">Budget selon votre secteur</div>
+        <p>Le prix du foncier varie fortement selon la zone : plus tendu autour de Strasbourg, plus accessible dans le Doubs ou la Haute-Saône. Ces différences impactent directement votre budget global.</p>
+        <a href="#local" class="local-note-link">→ Quel budget pour construire dans votre secteur ?</a>
+      </div>
+
+      <div class="satellite-group">
+        <div class="satellite-label">Article associé</div>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Frais de notaire pour un terrain : comment les estimer ?</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="content-section" id="s6">
+      <div class="section-number">Section 06</div>
+      <h2>Comment un constructeur peut vous aider à trouver un terrain ?</h2>
+      <p class="body-text">Maisons Stéphane Berger dispose d'un réseau de partenaires fonciers en Alsace et en Franche-Comté. Nous pouvons vous orienter vers des terrains adaptés à votre projet et à votre budget, parfois avant leur mise en vente publique.</p>
+      <p class="body-text">Faire appel à un constructeur dès la recherche foncière permet aussi de <strong>valider la faisabilité technique</strong> avant l'achat, évitant ainsi les mauvaises surprises liées à la configuration de la parcelle.</p>
+
+      <div class="satellite-group">
+        <div class="satellite-label">Article associé</div>
+        <a href="#" class="satellite-link">
+          <span class="satellite-link-text">Comment un constructeur peut vous aider à trouver un terrain ?</span>
+          <span class="satellite-link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION LOCALE -->
+    <section class="local-section" id="local">
+      <div class="section-number">Construire dans votre secteur</div>
+      <h2>Trouver un terrain selon votre zone de projet</h2>
+      <p class="body-text">Les contraintes foncières, les PLU et les prix varient fortement selon les secteurs. Retrouvez nos guides locaux pour construire dans la zone qui vous correspond.</p>
+
+      <div class="local-grid">
+
+        <div class="local-zone">
+          <div class="local-zone-header">Alsace</div>
+          <div class="local-zone-links">
+            <a href="#" class="local-zone-link">
+              <span>Faire construire en Alsace</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Terrain dans le Haut-Rhin</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Terrain dans le Bas-Rhin</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Faire construire autour de Colmar</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Faire construire autour de Mulhouse</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Faire construire autour de Strasbourg</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Budget pour construire en Alsace</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="local-zone">
+          <div class="local-zone-header">Franche-Comté</div>
+          <div class="local-zone-links">
+            <a href="#" class="local-zone-link">
+              <span>Faire construire en Franche-Comté</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Terrain dans le Doubs</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Terrain dans le Territoire de Belfort</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Faire construire autour de Besançon</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Faire construire autour de Belfort</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Terrain en Haute-Saône</span>
+              <span>→</span>
+            </a>
+            <a href="#" class="local-zone-link">
+              <span>Budget pour construire en Franche-Comté</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="faq-section" id="faq">
+      <div class="section-number">FAQ</div>
+      <h2>Questions fréquentes sur le choix du terrain</h2>
+
+      <details>
+        <summary>Comment savoir si un terrain est constructible ? <span class="summary-icon">+</span></summary>
+        <div class="faq-answer">Il faut consulter le PLU de la commune et demander un certificat d'urbanisme opérationnel en mairie. Ce document officiel, gratuit et valable 18 mois, confirme si votre projet est réalisable sur la parcelle.</div>
+      </details>
+
+      <details>
+        <summary>Quelle est la différence entre un terrain en lotissement et un terrain diffus ? <span class="summary-icon">+</span></summary>
+        <div class="faq-answer">Un lotissement est déjà borné, viabilisé et soumis à un règlement de lotissement. Un terrain diffus offre plus de liberté mais demande plus de vérifications : constructibilité, accès, réseaux, PLU. La liberté de conception y est généralement plus grande.</div>
+      </details>
+
+      <details>
+        <summary>Combien coûte la viabilisation d'un terrain ? <span class="summary-icon">+</span></summary>
+        <div class="faq-answer">Le coût varie selon la distance aux réseaux et la configuration du terrain. Il oscille généralement entre 5 000 et 25 000 € pour un terrain standard, mais peut être plus élevé en zone rurale ou sur terrain en pente.</div>
+      </details>
+
+      <details>
+        <summary>Faut-il acheter le terrain avant de signer avec un constructeur ? <span class="summary-icon">+</span></summary>
+        <div class="faq-answer">Non, et c'est même déconseillé. Il est recommandé d'impliquer votre constructeur avant l'achat pour valider la faisabilité technique et éviter d'acquérir un terrain inadapté à votre projet.</div>
+      </details>
+
+      <details>
+        <summary>Quels frais prévoir en plus du prix d'achat du terrain ? <span class="summary-icon">+</span></summary>
+        <div class="faq-answer">Frais de notaire (7 à 8 %), éventuels frais de bornage, taxe d'aménagement, et coûts de viabilisation si le terrain n'est pas raccordé aux réseaux. Comptez environ 10 à 15 % de frais supplémentaires au minimum.</div>
+      </details>
+    </section>
+
+    <!-- CTA FINAL -->
+    <div class="cta-final" id="cta">
+      <div class="cta-final-eyebrow">Maisons Stéphane Berger</div>
+      <h2>Vous avez un terrain en vue en Alsace ou en Franche-Comté ?</h2>
+      <p>Nos conseillers étudient la faisabilité de votre projet avant l'achat, sans engagement. Un terrain bien choisi, c'est un projet qui se construit sereinement.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn-primary">Parler à un conseiller</a>
+        <a href="#" class="btn-secondary">Voir nos terrains disponibles</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sommaire">
+      <div class="sommaire-title">Dans ce guide</div>
+      <ol>
+        <li><a href="#s1">Terrain diffus ou lotissement</a></li>
+        <li><a href="#s2">Constructibilité et PLU</a></li>
+        <li><a href="#s3">Viabilisation, pente et réseaux</a></li>
+        <li><a href="#s4">Orientation et implantation</a></li>
+        <li><a href="#s5">Budget et frais à anticiper</a></li>
+        <li><a href="#s6">Le rôle du constructeur</a></li>
+        <li><a href="#local">Construire dans votre secteur</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </div>
+
+    <div class="sidebar-cta">
+      <div class="sidebar-cta-label">Besoin d'un conseil ?</div>
+      <p>Nos conseillers locaux connaissent les communes, les PLU et les terrains disponibles en Alsace et Franche-Comté.</p>
+      <a href="#">Démarrer mon projet</a>
+      <a href="#" class="secondary">Voir les terrains disponibles</a>
+    </div>
+  </aside>
+
+</div>
+
+<footer>
+  <p>© 2025 Maisons Stéphane Berger · Groupe Vivialys · Tous droits réservés</p>
+</footer>
+
+<script>
+  document.querySelectorAll('details').forEach(d => {
+    d.addEventListener('toggle', () => {
+      const icon = d.querySelector('.summary-icon');
+      if (icon) icon.textContent = d.open ? '×' : '+';
+    });
+  });
+</script>
+
+</body>
+</html>
